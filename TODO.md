@@ -1,0 +1,1 @@
+- [x] Update MovieController@homeMovies to handle search by title and return view('movies')
